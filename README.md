@@ -16,6 +16,8 @@ These are mostly simple projects that I made to practice Python basics and get m
 * if/else statements
 * Loops
 * Functions
+* Classes and objects
+* Object-oriented programming
 * Lists
 * User input
 * Random module
